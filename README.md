@@ -1,0 +1,1 @@
+# kamen.nojnitsi.bumaga_game
